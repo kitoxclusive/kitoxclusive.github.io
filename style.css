@@ -146,18 +146,18 @@ html.js .lk.rv.in a:nth-child(8){animation-delay:.4s}
 .soc a:hover::after,.soc a:focus-visible::after{opacity:1}
 .soc a:focus-visible{outline:2px solid #7eefff;outline-offset:3px}
 
-main h2{position:relative}
-main h2::after{content:"";position:absolute;left:50%;bottom:-.4em;width:min(5.5rem,42%);height:2px;border-radius:2px;background:linear-gradient(90deg,#ff4d8d,#c8a2ff 50%,#5ce1ff);box-shadow:0 0 8px rgba(255,80,160,.65);transform:translateX(-50%) scaleX(1);transform-origin:center;pointer-events:none}
-.about h2::after,.sub main h2::after{left:0;transform:scaleX(1);transform-origin:left}
-html.js main h2::after{transform:translateX(-50%) scaleX(0);transition:transform .5s ease-out}
-html.js .about h2::after,html.js .sub main h2::after{transform:scaleX(0)}
+section h2{position:relative}
+section h2::after{content:"";position:absolute;left:50%;bottom:-.4em;width:min(5.5rem,42%);height:2px;border-radius:2px;background:linear-gradient(90deg,#ff4d8d,#c8a2ff 50%,#5ce1ff);box-shadow:0 0 8px rgba(255,80,160,.65);transform:translateX(-50%) scaleX(1);transform-origin:center;pointer-events:none}
+.about h2::after,.sub section h2::after{left:0;transform:scaleX(1);transform-origin:left}
+html.js section h2::after{transform:translateX(-50%) scaleX(0);transition:transform .5s ease-out}
+html.js .about h2::after,html.js .sub section h2::after{transform:scaleX(0)}
 html.js .rv.in h2::after{transform:translateX(-50%) scaleX(1)}
-html.js .about .rv.in h2::after,html.js .sub main .rv.in h2::after{transform:scaleX(1)}
+html.js .about .rv.in h2::after,html.js .sub .rv.in h2::after{transform:scaleX(1)}
 
 @media(prefers-reduced-motion:reduce){
 html.js .rv,html.js .lk a{opacity:1!important;transform:none!important}
 html.js .lk a{animation:none!important}
-html.js .lk a::after,html.js .soc a::after,.ctas .btn:not(.ghost)::after{opacity:0!important}
-html.js main h2::after{transform:translateX(-50%) scaleX(1)!important}
-html.js .about h2::after,html.js .sub main h2::after{transform:scaleX(1)!important}
+html.js .lk a::after,html.js .soc a::after,.ctas .btn:not(.ghost)::after{opacity:0!important;animation:none!important;transition:none!important}
+html.js section h2::after{transform:translateX(-50%) scaleX(1)!important;transition:none!important;animation:none!important}
+html.js .about h2::after,html.js .sub section h2::after{transform:scaleX(1)!important}
 }
